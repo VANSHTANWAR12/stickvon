@@ -1,0 +1,20 @@
+﻿# Godot cache
+.godot/
+.import/
+
+# Game exports and backups
+/*.rar
+/*.zip
+/*.wasm
+/*.pck
+/*.exe
+
+# Build directories
+build/
+exports/
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
